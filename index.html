@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'; require-trusted-types-for 'script'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#eadcc0">
+  <title>Антисанитария — пачка сигарет</title>
+  <meta name="description" content="Интерактивный плакат: пачка сигарет, каждая сигарета вытягивается кликом. Для антисанитарии.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="sr-only">Эта пачка сигарет — для антисанитарии. Вытяни сигарету кликом.</h1>
+  <canvas id="scene" role="img" aria-label="Плакат в духе конструктивизма: пачка сигарет, из которой торчат девять сигарет, каждую можно вытянуть кликом. Надпись: «Эта пачка — для антисанитарии. Вытяни сигарету кликом»."></canvas>
+  <noscript><p class="noscript">Чтобы увидеть плакат, включите JavaScript.</p></noscript>
+
+  <button id="music" class="music-btn" type="button" aria-pressed="false" aria-label="Включить музыку">
+    <span class="music-ico" aria-hidden="true">♪</span><span class="music-label">марш</span>
+  </button>
+
+  <script src="art.js"></script>
+  <script src="scene.js"></script>
+  <script src="music.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
